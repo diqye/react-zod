@@ -47,6 +47,7 @@ const result = await Bun.build({
   target: "browser",
   external: ["react","react-dom","zod"],
   // sourcemap: "linked",
+  format: "esm",
   define: {
     "process.env.NODE_ENV": JSON.stringify("production"),
   },
@@ -63,6 +64,11 @@ await Bun.write("dist.css",`
 ${css_text.slice(start_index + start_flag.length)}
 `)
 console.log("css文件 -> 成功\n\n")
+
+const core_file = Bun.file("dist-npm/core.js")
+const js_text = await core_file.text()
+await Bun.write("dist-npm/core.js",js_text.replaceAll('"use client"',""))
+console.log("删除 use client  -> 成功\n\n")
 
 const end = performance.now();
 

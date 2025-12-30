@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/71dbe4fd-3a4a-48e8-9a51-c4999b3657b8
 
 > 视频中演示的源码在`src/demo`中
 
->  在线预览 [wwww.dogdog.work/react-zod](wwww.dogdog.work/react-zod)
+>  在线预览 [wwww.dogdog.work/react-zod](http://wwww.dogdog.work/react-zod)
 
 ## 核心特性
 - 开箱即用：传入Zod Schema，无需手写任何UI代码
