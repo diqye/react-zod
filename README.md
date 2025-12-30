@@ -1,6 +1,13 @@
 # @diqye/react-zod
 React开箱即用表单库，深度整合Zod Schema，调用`useZodForm`传入`Zod Schema`就能直接渲染表单`holder`，无需编写UI代码，自动实现Zod数据校验，兼容TailwindCSS样式且支持暗黑模式，表单数据联动一步到位
 
+
+https://github.com/user-attachments/assets/71dbe4fd-3a4a-48e8-9a51-c4999b3657b8
+
+> 视频中演示的源码在`src/demo`中
+
+>  在线预览 [wwww.dogdog.work/react-zod](wwww.dogdog.work/react-zod)
+
 ## 核心特性
 - 开箱即用：传入Zod Schema，无需手写任何UI代码
 - 丰富的Schema类型支持：覆盖string/number/object等多类Zod基础类型
