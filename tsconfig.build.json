@@ -1,0 +1,10 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "declaration": true,
+        "emitDeclarationOnly": true,
+        "outDir": "dist-npm/",
+        "noEmit": false
+    },
+    "include": ["src/core/core.tsx"]
+}
